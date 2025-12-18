@@ -1,0 +1,51 @@
+ID,Airline,Departure,Destination,Departure Time,Arrival Time,Status,Runway
+20,British Airways,MIA,DXB,05:30,9:30,Scheduled,1
+49,Southwest Airlines,ORD,DXB,05:45,9:45,Scheduled,1
+22,Emirates,SAN,LON,06:30,11:30,Scheduled,2
+48,Emirates,SFO,ATL,06:45,10:45,Scheduled,2
+45,Frontier Airlines,SEA,LON,07:15,10:15,Scheduled,2
+28,Spirit Airlines,JFK,LAS,07:45,9:45,Scheduled,2
+5,American Airlines,SAN,DXB,08:15,11:15,Scheduled,1
+11,Alaska Airlines,LAX,LAS,08:15,11:15,Scheduled,3
+29,Delta Airlines,ORD,SAN,08:30,12:30,Scheduled,1
+7,JetBlue,SAN,LAS,08:30,9:30,Scheduled,3
+40,Alaska Airlines,DXB,SFO,08:45,13:45,Scheduled,2
+9,Frontier Airlines,BOS,MCO,09:00,11:00,Scheduled,1
+31,Delta Airlines,SEA,DXB,09:15,14:15,Scheduled,1
+42,Delta Airlines,SEA,DFW,09:45,12:45,Scheduled,2
+37,Southwest Airlines,DFW,SEA,09:45,13:45,Scheduled,3
+30,JetBlue,LON,JFK,10:15,14:15,Scheduled,1
+44,Alaska Airlines,JFK,DEN,10:45,12:45,Scheduled,2
+19,Indigo,Mumbai,India,12:00,3:00,Adjusted,2
+16,Frontier Airlines,JFK,SFO,12:15,14:15,Scheduled,1
+13,United Airlines,SFO,BOS,13:00,17:00,Scheduled,1
+8,British Airways,MIA,SEA,13:15,16:15,Scheduled,3
+41,JetBlue,MIA,LAX,13:15,15:15,Scheduled,1
+23,Spirit Airlines,DFW,ATL,13:30,17:30,Scheduled,3
+35,Alaska Airlines,DFW,BOS,13:30,14:30,Scheduled,1
+10,United Airlines,ORD,LON,13:45,15:45,Scheduled,2
+36,Spirit Airlines,SAN,MCO,14:45,16:45,Scheduled,2
+25,British Airways,SAN,MIA,16:00,17:00,Scheduled,2
+38,British Airways,DXB,SAN,16:30,21:30,Scheduled,1
+24,American Airlines,JFK,ATL,17:00,18:00,Scheduled,2
+17,Frontier Airlines,LAS,MIA,17:00,20:00,Scheduled,3
+4,American Airlines,DFW,ORD,17:15,21:00,Scheduled,2
+34,British Airways,SAN,NYC,17:15,19:15,Scheduled,3
+46,Emirates,ATL,SFO,18:00,22:00,Scheduled,1
+15,Frontier Airlines,ATL,DFW,19:30,20:30,Scheduled,3
+50,JetBlue,MCO,LAX,19:30,21:30,Scheduled,1
+33,Alaska Airlines,BOS,SEA,19:45,0:30,Scheduled,1
+27,Spirit Airlines,SFO,SAN,20:00,23:00,Scheduled,1
+14,Alaska Airlines,JFK,DXB,20:15,21:15,Emergency,2
+3,JetBlue,MIA,LON,20:30,1:30,Scheduled,1
+6,United Airlines,ATL,SAN,20:45,23:45,Scheduled,2
+43,JetBlue,LAS,BOS,21:15,22:15,Scheduled,2
+19,JetBlue,DXB,JFK,21:15,2:15,Scheduled,3
+47,United Airlines,DFW,SFO,21:30,2:30,Scheduled,1
+12,United Airlines,LAX,ATL,21:45,22:45,Emergency,3
+26,Alaska Airlines,DEN,ATL,22:15,2:15,Scheduled,3
+39,British Airways,LON,MIA,22:15,3:15,Scheduled,2
+32,Southwest Airlines,MCO,DFW,23:00,1:00,Scheduled,1
+2,Emirates,DFW,DXB,23:15,2:15,Scheduled,1
+18,American Airlines,LAS,SFO,23:30,4:30,Scheduled,3
+21,United Airlines,LAS,SEA,23:30,1:30,Scheduled,2
